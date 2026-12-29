@@ -3,6 +3,7 @@ library(ggplot2)
 df = read.csv("titanic.csv")
 print(nrow(df))
 print(mean(df$Fare))
+print(mean(df$Age, na.rm = TRUE))
 
 p = ggplot(df, aes(x = Fare)) +
   geom_histogram() +
@@ -10,3 +11,6 @@ p = ggplot(df, aes(x = Fare)) +
 ggsave("fare_hist.png", plot = p, width = 6, height = 4)
 
 print(mean(df$Age, na.rm= TRUE))
+
+# Maya asked the agent to:
+print(range(df$Age, na.rm = TRUE))
