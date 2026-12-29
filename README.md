@@ -1,3 +1,8 @@
-# vscode_practice
-My first R and Python scripts on my computer.
-My first update in README
+# README 
+
+## Sub title
+- first.R
+- hello.R
+- titanic.csv
+- one word is **bold**
+- Added a small change.
